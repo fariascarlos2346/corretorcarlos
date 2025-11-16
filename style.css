@@ -4,11 +4,24 @@
     box-sizing: border-box;
 }
 
+.corpo {
+    background: blue;
+
+    }
+
+.watsapp {
+    color:rgb(44, 194, 7);
+}
+
 img {
     height: 200px;
     border-radius: 30%;
     margin-bottom: 30px;
+}
 
+.image{
+    height: 180px;
+    width: 400px;
 }
 
 button {
@@ -74,10 +87,14 @@ video {
 }
 
 p {
-    color: white;
+    color: rgb(23, 171, 6);
     font-size: 20px;
     text-align: justify;
     margin: 10px;
+}
+
+.faleconosco {
+    color:rgb(198, 201, 179);
 }
 
 .link-whatsapp img {
